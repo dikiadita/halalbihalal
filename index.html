@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Undangan Halal Bihalal Keluarga Besar Bani H.Abdul Majid Lamongan. Mari mempererat tali silaturahmi.">
+    <title>Undangan Halal Bihalal</title>
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🕌</text></svg>">
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Phosphor Icons -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'islamic-green': '#5d6d4a', /* Disesuaikan sedikit menyerupai hijau di gambar */
+                        'islamic-green-dark': '#4a573b',
+                        'islamic-gold': '#d4af37',
+                        'islamic-light': '#f4f5f0',
+                    },
+                    fontFamily: {
+                        'sans': ['Poppins', 'sans-serif'],
+                        'arabic': ['Amiri', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+         body {
+            background-color: #f4f5f0;
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%235d6d4a' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+        }
+        
+        .glass-card {
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(212, 175, 55, 0.2);
+            box-shadow: 0 10px 30px rgba(93, 109, 74, 0.08);
+        }
+
+        /* Floating Animation for Lanterns */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+        .animate-float-delayed {
+            animation: float 5s ease-in-out infinite 2s;
+        }
+
+        /* Fade in up animation */
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .fade-in-up {
+            animation: fadeInUp 1s ease-out forwards;
+            opacity: 0;
+        }
+        
+        .delay-100 { animation-delay: 0.1s; }
+        .delay-200 { animation-delay: 0.2s; }
+        .delay-300 { animation-delay: 0.3s; }
+        .delay-400 { animation-delay: 0.4s; }
+        .delay-500 { animation-delay: 0.5s; }
+    </style>
+</head>
+<body class="text-gray-800 antialiased overflow-x-hidden selection:bg-islamic-gold selection:text-white">
+
+    <!-- Cover Overlay -->
+    <div id="welcome-cover" class="fixed inset-0 z-[100] bg-[#f4f5f0] flex flex-col items-center justify-center transition-all duration-700">
+        <div class="text-center p-6 fade-in-up">
+            <i class="ph-fill ph-mosque text-6xl text-islamic-green mb-6 animate-float"></i>
+            <h3 class="text-islamic-gold font-semibold tracking-widest uppercase mb-4 text-sm md:text-base">Undangan Spesial</h3>
+            <h1 class="font-arabic text-4xl md:text-5xl text-islamic-green font-bold mb-4 leading-tight">
+                Halal Bihalal
+            </h1>
+            <p class="text-gray-600 mb-8 max-w-sm mx-auto">Keluarga Besar "Bani H.Abdul Majid" Lamongan</p>
+            
+            <button id="open-invitation" class="bg-islamic-green hover:bg-[#4a573b] text-white px-8 py-3 rounded-full font-medium transition-transform hover:scale-105 shadow-lg flex items-center justify-center gap-2 mx-auto">
+                <i class="ph ph-envelope-open text-xl"></i> Buka Undangan
+            </button>
+        </div>
+    </div>
+
+    <!-- Ornaments -->
+    <div class="fixed top-0 left-4 md:left-10 text-islamic-gold opacity-80 z-0 animate-float">
+        <i class="ph-fill ph-mosque text-6xl"></i>
+    </div>
+    <div class="fixed top-0 right-4 md:right-10 text-islamic-gold opacity-80 z-0 animate-float-delayed">
+        <i class="ph-fill ph-lantern text-6xl"></i>
+    </div>
+
+    <main class="relative z-10 max-w-3xl mx-auto px-4 py-12 min-h-screen flex flex-col items-center justify-center">
+        
+        <!-- Header Section -->
+        <header class="text-center w-full fade-in-up mb-12">
+            <h3 class="text-islamic-gold font-semibold tracking-widest uppercase mb-4 text-sm md:text-base">Undangan Spesial</h3>
+            <h1 class="font-arabic text-4xl md:text-6xl text-islamic-green font-bold mb-4 leading-tight">
+                Halal Bihalal
+            </h1>
+            <p class="text-lg md:text-xl text-gray-600 mb-6 italic">Keluarga Besar "Bani H.Abdul Majid" Lamongan</p>
+            
+            <div class="w-24 h-1 bg-islamic-gold mx-auto rounded-full mb-8"></div>
+            
+            <p class="font-arabic text-2xl md:text-3xl text-islamic-green mb-4">
+                بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم
+            </p>
+            <p class="text-gray-600 max-w-lg mx-auto leading-relaxed px-4">
+                Assalamu'alaikum Warahmatullahi Wabarakatuh.<br><br>
+                Dalam suasana fitri yang penuh berkah, kami bermaksud mengundang Bapak/Ibu/Saudara/i untuk hadir dalam acara Halal Bihalal guna mempererat tali silaturahmi.
+            </p>
+        </header>
+
+        <!-- Interactive Info Cards -->
+        <section class="w-full mb-12">
+            <div class="glass-card rounded-2xl p-6 md:p-8 text-center fade-in-up delay-100 flex flex-col items-center transform transition hover:scale-[1.02] duration-300">
+                <h3 class="font-bold text-2xl text-islamic-green mb-6 border-b pb-4 border-gray-200/50 w-full">Detail Acara</h3>
+
+                <div class="flex flex-col md:flex-row justify-center items-center gap-6 md:gap-12 w-full mb-8">
+                    <!-- Waktu -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-12 bg-islamic-green rounded-full flex items-center justify-center mb-3 text-islamic-gold shadow-md">
+                            <i class="ph ph-calendar-blank text-2xl"></i>
+                        </div>
+                        <p class="text-gray-800 font-semibold text-lg">Minggu, 22 Maret 2026</p>
+                        <p class="text-gray-600">08:00 WIB - Selesai</p>
+                    </div>
+
+                    <!-- Divider for desktop -->
+                    <div class="hidden md:block w-px h-16 bg-gray-300"></div>
+                    <!-- Divider for mobile -->
+                    <div class="block md:hidden w-16 h-px bg-gray-300 my-2"></div>
+
+                    <!-- Lokasi -->
+                    <div class="flex flex-col items-center">
+                        <div class="w-12 h-12 bg-islamic-green rounded-full flex items-center justify-center mb-3 text-islamic-gold shadow-md">
+                            <i class="ph ph-map-pin text-2xl"></i>
+                        </div>
+                        <p class="text-gray-800 font-semibold text-lg">Rumah Kel. H.Moh.Achtiem</p>
+                        <p class="text-gray-600 text-sm">Magersari Gg.Musi - Lamongan</p>
+                    </div>
+                </div>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-col md:flex-row gap-4 w-full justify-center">
+                    <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&text=Halal+Bihalal+Keluarga&dates=20260322T010000Z/20260322T060000Z&details=Acara+Silaturahmi+dan+Halal+Bihalal&location=Gedung+Serbaguna+Al-Hikmah,+Jakarta" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-islamic-green hover:bg-[#0a382a] text-white px-6 py-3 rounded-full font-medium transition-colors shadow-md w-full md:w-auto">
+                        <i class="ph ph-calendar-plus text-xl"></i> Simpan ke Kalender
+                    </a>
+                    <a href="https://maps.app.goo.gl/up13XcTH6xhSiAJ27" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 bg-islamic-gold hover:bg-[#b8952b] text-white px-6 py-3 rounded-full font-medium transition-colors shadow-md w-full md:w-auto">
+                        <i class="ph ph-navigation-arrow text-xl"></i> Buka Google Maps
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Countdown Timer -->
+        <section class="w-full max-w-2xl glass-card rounded-2xl p-8 text-center fade-in-up delay-300 mb-12">
+            <h3 class="font-bold text-xl text-islamic-green mb-6 border-b pb-4 border-gray-200">Menuju Hari H</h3>
+            <div class="grid grid-cols-4 gap-2 md:gap-4 text-islamic-green">
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-20 md:h-20 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center text-2xl md:text-4xl font-bold font-sans" id="days">00</div>
+                    <span class="text-xs md:text-sm mt-2 font-medium">Hari</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-20 md:h-20 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center text-2xl md:text-4xl font-bold font-sans" id="hours">00</div>
+                    <span class="text-xs md:text-sm mt-2 font-medium">Jam</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-20 md:h-20 bg-white rounded-xl shadow-sm border border-gray-100 flex items-center justify-center text-2xl md:text-4xl font-bold font-sans" id="minutes">00</div>
+                    <span class="text-xs md:text-sm mt-2 font-medium">Menit</span>
+                </div>
+                <div class="flex flex-col items-center">
+                    <div class="w-14 h-14 md:w-20 md:h-20 bg-islamic-green text-islamic-gold rounded-xl shadow-sm flex items-center justify-center text-2xl md:text-4xl font-bold font-sans" id="seconds">00</div>
+                    <span class="text-xs md:text-sm mt-2 font-medium">Detik</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Doa / Quote Section from Image -->
+        <section class="w-full mb-12 fade-in-up delay-300">
+            <div class="bg-islamic-green rounded-[40px] p-8 md:p-12 text-center text-white shadow-xl relative overflow-hidden border-4 border-white">
+                <!-- Decorative background elements to mimic the image -->
+                <div class="absolute -top-10 -left-10 w-32 h-32 bg-white opacity-10 rounded-full blur-2xl"></div>
+                <div class="absolute -bottom-10 -right-10 w-32 h-32 bg-white opacity-10 rounded-full blur-2xl"></div>
+                
+                <div class="relative z-10">
+                    <p class="font-arabic text-2xl md:text-4xl leading-loose md:leading-loose mb-6 text-white" dir="rtl">
+                        تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ صِيَامَنَا وَصِيَامَكُمْ، كُلُّ عَامٍ وَأَنْتُمْ بِخَيْرٍ
+                    </p>
+                    <div class="w-16 h-1 bg-islamic-gold mx-auto my-6 rounded-full"></div>
+                    <p class="font-sans text-sm md:text-base tracking-widest leading-relaxed text-white/90 uppercase font-medium max-w-xl mx-auto">
+                        Dalam kebersamaan kita menemukan kekuatan. Mohon maaf atas segala kesalahan, semoga Allah selalu memberikan rahmat-Nya.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Closing -->
+        <footer class="text-center w-full fade-in-up delay-400">
+            <p class="text-gray-600 px-4 leading-relaxed max-w-lg mx-auto mb-10">
+                Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu dan bersilaturahmi.
+            </p>
+            
+            <h3 class="font-arabic text-2xl text-islamic-green mb-2">Wassalamu'alaikum</h3>
+            <p class="text-gray-500 text-sm">Warahmatullahi Wabarakatuh</p>
+
+            <p class="mt-16 text-xs text-gray-400">
+                &copy; 2026 Keluarga Besar. Dibuat dengan sepenuh hati.
+            </p>
+        </footer>
+
+    </main>
+
+    <!-- Script for Countdown Timer -->
+    <script>
+        // Set the date we're counting down to (22 Maret 2026 08:00:00 WIB)
+        // Adjust this date as needed!
+        const countDownDate = new Date("Mar 22, 2026 08:00:00").getTime();
+
+        // Update the count down every 1 second
+        const x = setInterval(function() {
+
+            // Get today's date and time
+            const now = new Date().getTime();
+
+            // Find the distance between now and the count down date
+            const distance = countDownDate - now;
+
+            // Time calculations for days, hours, minutes and seconds
+            const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+            // Display the result in the corresponding elements
+            document.getElementById("days").innerHTML = days < 10 ? "0" + days : days;
+            document.getElementById("hours").innerHTML = hours < 10 ? "0" + hours : hours;
+            document.getElementById("minutes").innerHTML = minutes < 10 ? "0" + minutes : minutes;
+            document.getElementById("seconds").innerHTML = seconds < 10 ? "0" + seconds : seconds;
+
+            // If the count down is finished, write some text
+            if (distance < 0) {
+                clearInterval(x);
+                document.getElementById("days").innerHTML = "00";
+                document.getElementById("hours").innerHTML = "00";
+                document.getElementById("minutes").innerHTML = "00";
+                document.getElementById("seconds").innerHTML = "00";
+                // You could also change a title text here to "Acara Sedang Berlangsung!"
+            }
+        }, 1000);
+    </script>
+
+    <!-- Audio Element -->
+    <audio id="bg-music" loop>
+        <!-- Ganti 'music.mp3' dengan path/URL file musik yang Anda inginkan -->
+        <source src="idul-fitri.mp3" type="audio/mpeg">
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <!-- Floating Audio Control -->
+    <button id="music-control" class="fixed bottom-4 right-4 z-50 bg-islamic-green text-islamic-gold p-3 rounded-full shadow-lg hover:bg-[#0a382a] transition-colors focus:outline-none flex items-center justify-center animate-bounce">
+        <i id="music-icon" class="ph-fill ph-speaker-slash text-2xl"></i>
+    </button>
+
+    <!-- Script for Audio -->
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const bgMusic = document.getElementById("bg-music");
+            const musicControl = document.getElementById("music-control");
+            const musicIcon = document.getElementById("music-icon");
+            let isPlaying = false;
+
+            // Fungsi untuk memutar musik
+            const playMusic = () => {
+                bgMusic.play().then(() => {
+                    isPlaying = true;
+                    musicIcon.classList.replace("ph-speaker-slash", "ph-speaker-high");
+                    musicControl.classList.remove("animate-bounce");
+                }).catch((error) => {
+                    console.log("Autoplay dicegah oleh browser. Pengguna harus berinteraksi terlebih dahulu.");
+                });
+            };
+
+            const cover = document.getElementById("welcome-cover");
+            const btnOpen = document.getElementById("open-invitation");
+
+            // Kunci scroll saat cover aktif
+            document.body.style.overflow = "hidden";
+
+            // Tombol buka undangan
+            btnOpen.addEventListener("click", () => {
+                playMusic();
+                cover.style.opacity = "0";
+                cover.style.transform = "translateY(-20px)";
+                setTimeout(() => {
+                    cover.style.display = "none";
+                    document.body.style.overflow = ""; // Kembalikan scroll
+                }, 700);
+            });
+
+            // Kontrol tombol musik (play/pause)
+            musicControl.addEventListener("click", (e) => {
+                e.stopPropagation(); // Mencegah trigger event body click
+                if (isPlaying) {
+                    bgMusic.pause();
+                    musicIcon.classList.replace("ph-speaker-high", "ph-speaker-slash");
+                } else {
+                    bgMusic.play();
+                    musicIcon.classList.replace("ph-speaker-slash", "ph-speaker-high");
+                    musicControl.classList.remove("animate-bounce");
+                }
+                isPlaying = !isPlaying;
+            });
+        });
+    </script>
+</body>
+</html>
